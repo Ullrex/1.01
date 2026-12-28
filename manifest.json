@@ -1,0 +1,11 @@
+{
+  "name": "Head Switcher",
+  "description": "Быстрая смена аккаунта одной кнопкой",
+  "authors": [
+    {
+      "name": "me"
+    }
+  ],
+  "main": "index.js",
+  "hash": "f29bab96d802aea34b79e6434bebca3bb3fbed646d052daf691259c145903e60"
+}
